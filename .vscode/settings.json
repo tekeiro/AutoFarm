@@ -1,0 +1,29 @@
+{
+    "godotTools.editorPath.godot4": "godot-mono",
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.jj": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/*.uid": true,
+        "**/*.import": true
+    },
+    "files.watcherExclude": {
+        ".git/objects/**": true,
+        ".git/subtree-cache/**": true,
+        ".hg/store/**": true,
+        "*/.git/objects/**": true,
+        "*/.git/subtree-cache/**": true,
+        "*/.hg/store/**": true,
+        "**/.godot/**": true
+    },
+    "search.exclude": {
+        "**/.godot/**": true
+    },
+    "terminal.integrated.fontFamily": "MesloLGS Nerd Font Mono",
+    "dotnetAcquisitionExtension.existingDotnetPath": [
+        { "extensionId": "ms-dotnettools.csharp", "path": "$HOME/.local/share/dotnetup/dotnet/dotnet" }
+    ]
+}
