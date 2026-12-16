@@ -2,6 +2,9 @@
 .godot/
 /android/
 
+recursos_graficos
+
+#################  IDE  ############################
 .idea
 .idea/
 
