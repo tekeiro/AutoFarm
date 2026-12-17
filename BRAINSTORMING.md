@@ -2,6 +2,7 @@ Tamaño del tile: 16x16 pixeles.
 Porque los assets que tengo son de 16x16 pixeles.
 
 
+## Fuentes de Recursos
 Las (Fuentes de Recursos) son elementos en el mapa donde se extraen los recursos (madera, piedra)
 En el mapa habran (Fuentes de Recursos):
 - Bosque
@@ -15,8 +16,9 @@ pero habra mapa de fertilidad del suelo.
 Los campos de cultivo seran de 3x3 tiles.
 Los campos de cultivo los cuidan los `Farmers`.
 Al poner el cultivo en el suelo, luego hay que elegir que cultivo se va a plantar. Los Farmer plantan las semillas, el precio de las semillas es descontado de las monedas al plantarse.
-Los Farmers plantan semillas, riegan los cultivos.
+Los Farmers riegan los cultivos.
 Los campos de cultivos son (Productores) que se construyen encima del suelo. (No puede construirse encima del agua por ejemplo).
+Los Farmer cosechan pero dejan la cosecha en el campo hasta que es retirada a base de transportadores.
 
 
 ## Objetivo del Juego
@@ -70,5 +72,5 @@ Tienen un horario
 ### Clases
 
 - `Farmers`: Son trabajadores que cuidan cultivos
-- ``: Para cortar madera
-- ``: Para coger piedra
+- `Lumberjacks`: Para cortar madera
+- `Quarrymen`: Para coger piedra
