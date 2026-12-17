@@ -2,6 +2,11 @@ Tamaño del tile: 16x16 pixeles.
 Porque los assets que tengo son de 16x16 pixeles.
 No se controlará a ningun personaje directamente, el control será la camara.
 
+## Controles
+- `WASD`: mover la camara
+- `Espacio` o `0`: pausar el tiempo
+- `1`, `2`, `3`: controlar la velocidad del tiempo
+
 
 # Objetivo del Juego
 El objetivo del juego es vender los recursos con lo que se consigue monedas.
@@ -37,6 +42,8 @@ Al poner el cultivo en el suelo, luego hay que elegir que cultivo se va a planta
 Los Farmers riegan los cultivos.
 Los campos de cultivos son (Productores) que se construyen encima del suelo. (No puede construirse encima del agua por ejemplo).
 Los Farmer cosechan pero dejan la cosecha en el campo hasta que es retirada a base de transportadores.
+El transportador puede coger la cosecha desde cualquier casilla del campo a la que llegue.
+El campo tiene un tope de cosecha almacenada. Si se llena, no se puede volver a plantar y el campo queda en pausa hasta que se retire cosecha.
 
 
 ## Fabricas
@@ -44,6 +51,7 @@ Estructuras que permiten construir nuevos recursos a partir de recursos que lleg
 En la Fabrica tendras que elegir que receta seguir, 
 pueden tener varias entradas si la receta requiere de varios recursos de entrada, y en principio una unica salida.
 (Opcionalmente puede haber salidas de residuos u salidas opcionales)
+Tendran celdas de entrada (donde llegan las cintas transportadoras) y celdas de salida (de donde salen las cintas).
 
 
 ## Edificios o Estructuras
@@ -53,6 +61,7 @@ Se pueden crear automatismos para que la granja funcione sola:
 ### Cintas transportadoras
 
 Transportan recursos en la direccion indicada
+Son un obstaculo para los trabajadores, igual que los edificios.
 
 ### Transportadores
 
@@ -69,6 +78,10 @@ Puede haber:
 - Punto de venta: todo los recursos que caen aqui seran vendidos automaticamente
 - Cofre de Contrato: todo los recursos que caen aqui sirven para satisfacer un contrato.
 - Cofre de Tienda: Almacen solo para reponer la tienda
+
+
+## Materiales de construccion
+La madera y la piedra se usaran como materiales de construccion.
 
 
 ----------------
@@ -88,14 +101,31 @@ Se ira completando cada nodo con la experiencia recibida.
 Si no se elige nada por parte del jugador, al completarse un nodo se elige el siguiente de manera automatica.
 
 
+## Paso del tiempo
+Habra dias con horas y minutos, y estaciones.
+El tiempo se puede pausar y cambiar de velocidad (ver Controles).
+
+
 -------------
 
 ## Trabajadores
 Tienen un salario mensual.
 Tienen un horario
+Cuando se acaba su horario se marchan, y vuelven al dia siguiente a la hora de inicio.
+Caminan por el mapa. Las cintas transportadoras y los edificios son obstaculos para ellos.
+No estan asignados a un sitio en concreto: siguen las ordenes que reciben en una cola de ordenes relacionadas con los cultivos.
 
 ### Clases
 
 - `Farmers`: Son trabajadores que cuidan cultivos
 - `Lumberjacks`: Para cortar madera
 - `Quarrymen`: Para coger piedra
+
+
+-------------
+
+# Prototipo
+Cadena basica (orientativa):
+Campo -> trigo -> Molino -> harina -> Panaderia -> pan
+
+La madera y la piedra no se tendran en cuenta en el prototipo.
